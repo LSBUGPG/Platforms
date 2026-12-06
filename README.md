@@ -1,0 +1,2 @@
+# Platforms
+example component
